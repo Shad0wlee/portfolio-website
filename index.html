@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css">
+    <title>Albert Martinez | Portfolio</title>
+    <meta name="description" content="Portfolio of Albert Martinez - Computer Science Student">
+</head>
+<body>
+    
+    <header>
+        <div class="logo">Martinez</div>
+        
+        <input type="checkbox" id="menu-toggle">
+        
+        <label for="menu-toggle" class="hamburger">
+            &#9776;
+        </label>
+    
+        <nav>
+            <ul>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#project" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="about" class="project-grid">
+            <div class="project-card" style="padding: 40px; border: none; background: transparent; box-shadow: none;">
+                
+                <h2 style="font-family: 'Fira Code', monospace; margin-bottom: 30px;">About Me</h2>
+                
+                <input type="radio" name="bio-switch" id="tab-1" checked> 
+                <input type="radio" name="bio-switch" id="tab-2">
+                    
+                <div id="intro-page" class="content-box">
+                    
+                    <div class="intro-layout">
+                        
+                        <div class="intro-text">
+                            <h1>
+                                <span class="tech-font highlight-orange">&lt;Hello&gt;</span><br>
+                                I'm Albert Martinez
+                                <br><span class="tech-font highlight-orange">&lt;/Hello&gt;</span>
+                            </h1>
+                            
+                            <p class="intro" style="margin: 0;">
+                                Driven by curiosity and a love for logic. As a first-year Computer Science student, I view every 
+                                <span class="highlight-red">coding challenge</span> as a new puzzle to be 
+                                <span class="highlight-green">solved.</span> 
+                                Whether I'm analyzing a chess match or debugging a website, I 
+                                <span class="highlight-yellow">love the process of learning something new</span>.
+                            </p>
+                        </div>
+                
+                        <div class="intro-image">
+                            <img src="pics/profile-pic.png" alt="Albert Martinez">
+                        </div>
+                
+                    </div>
+                
+                </div>
+                
+                <div id="bio-page" class="content-box">
+                    
+                    <div class="intro-layout">
+                        
+                        <p class="intro">
+                            <b>Bio:</b> "<span class="highlight-red">I approach computer science the same way I play</span> chess: with patience, strategy, and a <span class="highlight-green">focus on the end</span> game. Currently a first-year student, I am translating my <span class="highlight-yellow">love for logic puzzles and gaming</span> into writing clean, functional code."
+                        </p>
+                        <p class="intro">
+                            <b>Objectives:</b>
+                            "To <span class="highlight-red">master the fundamentals</span> of Web Development and solve complex algorithmic problems while <span class="highlight-green">learning from experienced</span> developers, with the ultimate <span class="highlight-yellow">goal of building software that impacts users'</span> daily lives."
+                        </p>
+                      
+                        <div class="intro-image">
+                            <img src="pics/profile-pic.png" alt="Albert Martinez">
+                        </div> 
+                        
+                    </div>
+
+                </div>
+                
+                <div class="project-card_links" style="margin-bottom:10px;">
+                    <label for="tab-1">Previous</label>
+                    <label for="tab-2">Next</label>
+                </div>
+                <div class="project-card_links">
+                    <a href="#project">View My Work</a>
+                    <a href="#contact">Let's Connect</a>
+                </div>
+            </div>
+        </section>
+        
+        <h2 style="font-family: 'Fira Code', monospace; margin: 40px 0 20px 0; margin-left: 10px;">Projects</h2>
+        <section id="project" class="project-grid">
+
+            <div class="project-card">
+
+                <h3 class="skill-title" style="font-size: 1.5rem;">Personal Website</h3>
+
+                <a href="pics.html">
+                    <img src="pics/per_web.png" alt="Photo of the website" class="pics">
+                </a>
+
+                <div class="tech-font">
+                    <p class="tech-font" style="margin-bottom:20px; font-size: .8rem;">You can click the image for Full View</p>
+                    <p style="margin-bottom:15px;">A fully responsive portfolio website designed from scratch to showcase my academic progress and technical projects.</p>
+                    <p style="margin-bottom:15px;">It features a aesthetic, CSS-based navigation logic, and an adaptive layout that works seamlessly on mobile and desktop devices.</p>
+                </div>
+                <div>
+                    <span class="tech-font"><b>Technologies:</b></span><br/>
+                    <div style="margin-bottom:10px; font-size: .9rem;" class="skill-title">
+                        <span>HTML5,</span>
+                        <span>CSS</span><br/>
+                    </div>
+                    <span>Status: <span style="color:#e5c07b;">Ongoing</span></span>
+                </div>
+
+                
+                <div class="project-card_links">
+                    <a href="vid.html" target="_blank">Live Demo</a>
+                    <a href="https://github.com/Shad0wlee" target="_blank">Github</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3 class="skill-title" style="font-size: 1.5rem;">Attendance Tracker</h3>
+                
+                <a href="pics2.html">
+                    <img src="pics/att-web.jfif" alt="Photo of the website" class="pics">
+                </a>
+
+                <div class="tech-font">
+                    <p class="tech-font" style="margin-bottom:20px; font-size: .8rem;">You can click the image for Full View</p>
+                    <p style="margin-bottom:15px;">A CLI (Command Line Interface) tool designed to automate the manual process of tracking student attendance.</p> 
+                    <p style="margin-bottom:15px;">This program utilizes file handling to read/write records and implements sorting algorithms to organize student data efficiently, eliminating the need for paper records.</p>
+                </div>
+                <div>
+                    <span class="tech-font"><b>Technologies:</b></span><br/>
+                    <div style="margin-bottom:10px; font-size: .9rem;" class="skill-title">
+                        <span>PYTHON,</span>
+                        <span>HTML,</span>
+                        <span>CSS,</span>
+                        <span>JAVASCRIPT,</span>
+                        <span>SUPABASE</span><br/>
+                    </div>
+                    <span>Status: <span style="color: #ff5f56;">Stopped</span></span>
+                </div>
+                <div class="project-card_links">
+                    <a href="vid2.html" target="_blank">Live Demo</a>
+                    <a href="https://github.com/Shad0wlee" target="_blank">Github</a>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <h3 class="skill-title" style="font-size: 1.5rem;">2D Game Platformer</h3>
+                
+                <a href="pics3.html">
+                    <img src="pics/2d-game.png" alt="Photo of the website" class="pics">
+                </a>
+
+                <div class="tech-font">
+                    <p class="tech-font" style="margin-bottom:20px; font-size: .8rem;">You can click the image for Full View</p>
+                    <p style="margin-bottom:15px;">An interactive side-scrolling game that challenges players to navigate obstacles and solve puzzles.</p>
+                    <p style="margin-bottom:15px;">This project helped me master Object-Oriented Programming concepts by managing player states, implementing collision detection physics, and designing modular game levels.</p>
+                </div>
+                <div>
+                    <span class="tech-font"><b>Technologies:</b></span><br/>
+                    <div style="margin-bottom:10px; font-size: .9rem;" class="skill-title">
+                        <span>Godot 4</span><br/>
+                    </div>
+                    <span>Status: <span style="color: #98c379;">Done</span></span>
+                </div>
+                <div class="project-card_links">
+                    <a href="vid3.html" target="_blank">Live Demo</a>
+                    <a href="https://github.com/Shad0wlee" target="_blank">Github</a>
+                </div>
+            </div>
+        </section>
+        
+        <section id="skills" style="margin-top: 60px;">
+    
+            <h2 style="margin-bottom: 30px; font-family: 'Fira Code', monospace; margin-left: 10px;">
+                Skills & Hobbies
+            </h2>
+        
+            <div class="skills-wrapper">
+                
+                <div class="skill-card">
+                    <h3 class="tech-font">Technical Proficiency</h3>
+                    
+                    <div class="skill-box">
+                        <div class="skill-info">
+                            <span>HTML & CSS</span>
+                            <span class="highlight-orange">90%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 90%;"></div>
+                        </div>
+                    </div>
+        
+                    <div class="skill-box">
+                        <div class="skill-info">
+                            <span>Python</span>
+                            <span class="highlight-orange">75%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+        
+                    <div class="skill-box">
+                        <div class="skill-info">
+                            <span>C / Logic</span>
+                            <span class="highlight-orange">60%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-box">
+                        <div class="skill-info">
+                            <span>Game Dev (Godot)</span>
+                            <span class="highlight-orange">30%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 30%;"></div>
+                        </div>
+                    </div>
+        
+                </div>
+        
+                <div class="skill-card">
+                    <h3 class="tech-font">Soft Skills & Hobbies</h3>
+                    
+                    <p style="color: #ccc; margin-bottom: 20px; font-size: 0.9rem;">
+                        Competencies developed through academic projects and chess strategy.
+                    </p>
+        
+                    <div class="soft-skills-grid">
+                        <span class="soft-tag">Problem Solving</span>
+                        <span class="soft-tag">Adaptability</span>
+                        <span class="soft-tag">Time Management</span>
+                        <span class="soft-tag">Team Collaboration</span>
+                        <span class="soft-tag">Critical Thinking</span>
+                    </div>
+        
+                    <h4 class="tech-font" style="margin-top: 30px; margin-bottom: 15px; color: #ff6d1f;">Hobbies</h4>
+                    <div class="hobbies-grid">
+                        <div class="hobby-item">♟️ Chess</div>
+                        <div class="hobby-item">🎮 Gaming</div>
+                        <div class="hobby-item">🧩 Puzzles</div>
+                        <div class="hobby-item">📚 Reading</div>
+                    </div>
+                </div>
+        
+            </div>
+        </section>
+    </main>
+    
+    <footer id="contact">
+        <div class="footer-info-grid">
+            
+            <div class="footer-col brand-col">
+                <div class="logo" style="margin-left: 0; margin-bottom: 15px; justify-content: center;">Martinez</div>
+                <p>
+                    Merging logic, strategy, and code. 
+                    A Computer Science student focused on building clean, efficient, and responsive web solutions.
+                </p>
+                <br>
+                <span class="copyright">&copy; 2025 Albert Martinez. All rights reserved.</span>
+            </div>
+    
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                
+                <ul class="contact-details">
+                    <li>
+                        <span class="highlight-orange">📍</span> 
+                        <span>Caraga Region, Philippines</span>
+                    </li>
+                    
+                    <li>
+                        <span class="highlight-orange">✉️</span> 
+                        <a href="mailto:your.email@gmail.com" class="email-link">albert.dev@gmail.com</a>
+                    </li>
+                </ul>
+    
+                <h4 style="margin-top: 20px;">Follow Me</h4>
+                <div class="footer-socials">
+                    <a href="https://github.com/Shad0wlee" target="_blank">GitHub</a>
+                    <!--<a href="#" target="_blank">LinkedIn</a>-->
+                    <a href="https://www.facebook.com/albert.martinez.645500/" target="_blank">Facebook</a>
+                </div>
+            </div>
+    
+            <div class="footer-col form-col">
+                <h4>Send a Message</h4>
+                
+                <form class="form-footer">
+                    <input type="text" name="name" id="name" placeholder="Your Name" required/>
+                    <input type="email" name="email" id="email" placeholder="Your Email@example.com" required/>
+                    <textarea name="message" id="message" rows="3" placeholder="How can I help you?" required></textarea>
+                    
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+    
+        </div>
+    </footer>
+</body>
+</html>
